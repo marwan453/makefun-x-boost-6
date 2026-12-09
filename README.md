@@ -1,5 +1,11 @@
 # Not a programmer, yet Robby built Heyron with AI agents
 
+[![make.fun · boost-x-daily-20261209-2000](https://make.fun/badge/boost-x-daily-20261209-2000.svg)](https://make.fun/bounty/boost-x-daily-20261209-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261209-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261209-2000/marwan453/makefun-x-boost-6/rank.svg)](https://make.fun/bounty/boost-x-daily-20261209-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261209-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261209-2000/marwan453/makefun-x-boost-6/reward.svg)](https://make.fun/bounty/boost-x-daily-20261209-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261209-2000)
+
+[Boost make.fun's newest posts on X](https://make.fun/bounty/boost-x-daily-20261209-2000)
+
 Entry for **boost-x-daily-20261209-2000** — "Boost make.fun's newest posts on X".
 The bounty offers $100 shared across 50 places. It opens on 10 December 2026
 at 03:00 WIB and closes on 11 December 2026 at 03:00 WIB.
